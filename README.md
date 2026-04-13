@@ -33,7 +33,7 @@ The chatbot understands and responds naturally to user input:
 
 ### ⚙️ Backend Code
 
-![Backend Code](images/backend code.png)
+![Backend Code](images/backend-code.png)
 
 ---
 
